@@ -16,6 +16,8 @@ validation:
   boolean: ':attribute sahəsi doğru və ya yanlış olmalıdır.'
   distinct: ':attribute sahəsi dublikat dəyərə malikdir.'
   exists: 'Seçilmiş :attribute etibarsızdır.'
+  file_too_large: ':attribute çox böyükdür.'
+  file_upload_failed: ':attribute yükləmək uğursuz oldu.'
   filled: ':attribute sahəsinin dəyəri olmalıdır.'
   in: 'Seçilmiş :attribute etibarsızdır.'
   not_in: 'Seçilmiş :attribute etibarsızdır.'
