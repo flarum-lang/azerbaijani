@@ -1,53 +1,99 @@
-> **This language pack is searching for a maintainer!**
->
-> This language pack is maintained by the community. Anyone can translate through [Weblate](https://weblate.rob006.net/languages/az/flarum2/) and no one verifies contributed translations. If you want to help maintain this package, you can contact us in [this discussion](https://discuss.flarum.org/d/27519-the-flarum-language-project).
+# Azerbaijani language pack for [Flarum](https://flarum.org/)
+
+[![Latest Stable Version](https://img.shields.io/packagist/v/flarum-lang/azerbaijani?color=success&label=stable)](https://packagist.org/packages/flarum-lang/azerbaijani)
+[![License](https://img.shields.io/packagist/l/flarum-lang/azerbaijani)](https://packagist.org/packages/flarum-lang/azerbaijani)
+[![Total Downloads](https://img.shields.io/packagist/dt/flarum-lang/azerbaijani)](https://packagist.org/packages/flarum-lang/azerbaijani/stats)
+[![Monthly Downloads](https://img.shields.io/packagist/dm/flarum-lang/azerbaijani)](https://packagist.org/packages/flarum-lang/azerbaijani/stats)
+
+Azerbaijani translations for Flarum and popular extensions ([full list](#translation-status)). Requires Flarum <!-- flarum-version-start -->`2.0.0`<!-- flarum-version-stop --> or newer.
+
+[Azərbaycan dilində oxuyun](https://github.com/flarum-lang/azerbaijani/blob/2.x/README-az.md)
+
+<!-- flarum-lines-start -->
+
+You are viewing the language pack for **Flarum 2.x**. You can check which version your forum uses on the dashboard of the admin panel.
+
+Does your forum use Flarum 1.x? [Go to the language pack for Flarum 1.x](https://github.com/flarum-lang/azerbaijani/tree/master).
+
+<!-- flarum-lines-stop -->
 
 
-# [Flarum](https://flarum.org/) Azərbaycan dil paketi
+## Translating
 
-[![Latest Stable Version](https://poser.pugx.org/flarum-lang/azerbaijani/v)](https://packagist.org/packages/flarum-lang/azerbaijani) 
-[![Total Downloads](https://poser.pugx.org/flarum-lang/azerbaijani/downloads)](https://packagist.org/packages/flarum-lang/azerbaijani) 
-[![License](http://poser.pugx.org/flarum-lang/azerbaijani/license)](https://packagist.org/packages/flarum-lang/azerbaijani) 
-[![Monthly Downloads](https://poser.pugx.org/flarum-lang/azerbaijani/d/monthly)](https://packagist.org/packages/flarum-lang/azerbaijani) 
-[![Daily Downloads](https://poser.pugx.org/flarum-lang/azerbaijani/d/daily)](https://packagist.org/packages/flarum-lang/azerbaijani) 
+**[Translate to Azerbaijani on Weblate](https://weblate.rob006.net/languages/az/flarum2/)**
 
-Dil paketi tam tərçümə olunub Pluginlərin tərcüməsi davam edir Tərcümə olunan pluginlərin siyahısı aşağıdadır
+Translations are made on Weblate, no coding or Git knowledge is needed. You can also open a pull request in [rob006-software/flarum-translations](https://github.com/rob006-software/flarum-translations/tree/flarum2) (`flarum2` branch, `translations/az/` directory). Do not edit translation files in this repository, they are generated and your changes would be overwritten.
 
-## Yükləmə qaydası
 
-[Composer](https://getcomposer.org/) İstifadə edərək dil paketini yükləyə bilərsiniz:
+## Maintainers
+
+<!-- maintainers-start -->
+
+**This language pack has no maintainer.** Nobody reviews its translations, and new versions are published automatically after about a week.
+
+If you speak this language and want to look after this language pack, write in [this discussion](https://discuss.flarum.org/d/27519-the-flarum-language-project).
+
+<!-- maintainers-stop -->
+
+
+## Installation
+
+With [Composer](https://getcomposer.org/), in the directory of your forum:
+
+<!-- install-command-start -->
 
 ```console
-composer require "flarum-lang/azerbaijani:@dev"
+composer require "flarum-lang/azerbaijani:*"
 ```
 
-Admin paneldən dili aktiv etməyi unutmayın
+<!-- install-command-stop -->
+
+With [Extension Manager](https://github.com/flarum/extension-manager): find `flarum-lang/azerbaijani` in the admin panel and install it.
+
+Then enable the language pack in the admin panel. You can make it the default language on the *Basics* page.
 
 
-## Yeniləmə
-
-[Composer](https://getcomposer.org/) Yeniləmək üçün aşağıdakı komandaları yazın
+## Updating
 
 ```console
 composer update flarum-lang/azerbaijani
-```
-
-Sonra checkləri silin:
-
-```console
 php flarum cache:clear
 ```
 
+Extension Manager clears the cache by itself.
 
-## Flarum core üçün tərcümə statusu
+
+## Unstable version
+
+The unstable version has the newest translations, before they are reviewed and released. Install it with Composer:
+
+<!-- unstable-command-start -->
+
+```console
+composer require "flarum-lang/azerbaijani:1.x-dev|2.x-dev"
+php flarum cache:clear
+```
+
+<!-- unstable-command-stop -->
+
+To go back to stable releases, run the command from [Installation](#installation) and clear the cache.
+
+
+## Problems and suggestions
+
+Report them in [GitHub issues](https://github.com/flarum-lang/azerbaijani/issues) or on the [forum](https://discuss.flarum.org/d/40171).
+
+
+## Translation status
+
+### Flarum core
 
 | Component | Status |
 | --- | --- |
 | [Core](https://github.com/flarum/flarum-core) | [![Translation status](https://weblate.rob006.net/widgets/flarum2/az/core/svg-badge.svg)](https://weblate.rob006.net/projects/flarum2/core/az/) |
 | Validation | [![Translation status](https://weblate.rob006.net/widgets/flarum2/az/validation/svg-badge.svg)](https://weblate.rob006.net/projects/flarum2/validation/az/) |
 
-
-## Rəsmi uzantılar üçün tərcümə statusu
+### Official extensions
 
 <!-- flarum-extensions-list-start -->
 
@@ -73,8 +119,7 @@ php flarum cache:clear
 
 <!-- flarum-extensions-list-stop -->
 
-
-## Friends of Flarum uzantıları üçün tərcümə statusu
+### Friends of Flarum extensions
 
 <!-- fof-extensions-list-start -->
 
@@ -98,8 +143,7 @@ php flarum cache:clear
 
 <!-- fof-extensions-list-stop -->
 
-
-## Digər uzantılar üçün tərcümə statusu
+### Community extensions
 
 <!-- various-extensions-list-start -->
 
@@ -117,8 +161,7 @@ php flarum cache:clear
 
 <!-- various-extensions-list-stop -->
 
-
-## Pullu uzantılar üçün tərcümə statusu
+### Premium extensions
 
 <!-- premium-extensions-list-start -->
 
@@ -130,8 +173,6 @@ php flarum cache:clear
 
 ## Credits
 
-This language pack is part of [Flarum translations collective](https://github.com/rob006-software/flarum-translations).
+This language pack is part of the [Flarum translations collective](https://github.com/rob006-software/flarum-translations).
 
-Translation for Day.js comes from the [source](https://github.com/iamkun/dayjs/blob/v1.11.23/src/locale/az.js).
-
-Translation for `validation.yml` is based on [Laravel translations](https://github.com/Laravel-Lang/lang/blob/8.1.3/src/az/validation.php).
+Translations of dates come from [Day.js](https://github.com/iamkun/dayjs/blob/v1.11.23/src/locale/az.js).
